@@ -1,3 +1,6 @@
 [submodule "libcaesar"]
 	path = libcaesar
 	url = https://github.com/BatuhanTorlak/libcaesar.git
+[submodule "server"]
+	path = server
+	url = https://github.com/halilksya/sunucukriptoloji.git
