@@ -6,4 +6,5 @@ A tool for sending pdf files via secure (or unsecure) channels.
 This repo acts as monorepo for Papirus project. For more details read individual readme files of repos
 
 [libcaesar](libcaesar/Readme.md) -> Cryptography library
-[server](server/Readme.md) -> Server
+
+[Server](server/Readme.md) -> Server
